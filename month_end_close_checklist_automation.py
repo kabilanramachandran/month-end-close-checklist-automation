@@ -65,6 +65,7 @@ def analyse_month_end_close_checklist_automation():
         notes.append(f"- Overdue: {r['task']} (owner {r['owner']}, due day {int(r['due_day'])}, phase {r['phase']}).")
     notes.append("Escalation rule used here: anything incomplete past its due day is flagged, regardless of phase.")
 
+    summary = summary.rename(columns={'tasks': 'close_tasks', 'done': 'tasks_done', 'overdue': 'tasks_overdue'})
     return metrics, summary, notes
 
 
