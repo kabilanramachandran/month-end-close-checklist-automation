@@ -5,8 +5,10 @@
 By **Kabilan Ramachandran** — FP&A Analyst / Senior Accountant · MSc Business Analysis · CIMA in progress (Management Case Study level) · 7+ years UAE & Sri Lanka finance
 Category: Month-End Close & Consolidation · Tools: Python, pandas
 
+> Operations view: what needs attention, at a glance.
+
 ![Month-End Close Checklist & Tracker — dashboard summary from sample data](outputs/dashboard.png)
-*Dashboard computed from this project's synthetic sample data by running the code — KPI cards, chart and detail view. Not real company results.*
+*Operations view from synthetic sample data. Not real company results.*
 
 ![Month-End Close Checklist & Tracker — chart from sample data](outputs/chart.png)
 *Chart computed from this project's synthetic sample data by running the code — not real company results.*
