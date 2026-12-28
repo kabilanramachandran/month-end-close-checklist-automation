@@ -1,0 +1,16 @@
+task,phase,owner,due_day,status,duration_hrs
+Close AP subledger,Subledgers,A. Rahman,6,Not started,5.3
+Close AR subledger,General ledger,S. Fernando,2,Done,4.8
+Post payroll journal,Reconciliations,M. Khan,4,Done,0.6
+Depreciation run,Reporting,J. Mathew,3,Done,4.8
+FX revaluation,Review,R. Perera,8,Done,5.5
+Bank reconciliations,Subledgers,L. Thomas,5,Done,3.4
+Intercompany confirmation,General ledger,A. Rahman,2,Done,2.0
+Accruals and prepayments,Reconciliations,S. Fernando,7,Not started,4.0
+VAT control review,Reporting,M. Khan,3,Not started,2.9
+Trial balance review,Review,J. Mathew,1,Done,4.4
+P&L variance analysis,Subledgers,R. Perera,8,Done,4.2
+Balance sheet pack,General ledger,L. Thomas,3,In progress,3.0
+Management accounts draft,Reconciliations,A. Rahman,4,Done,3.2
+CFO review meeting,Reporting,S. Fernando,6,Done,4.6
+Lock prior period,Review,M. Khan,3,Done,2.4
